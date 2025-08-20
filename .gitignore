@@ -1,0 +1,7 @@
+obj/
+output/
+*.swp
+.objects
+librplidar.so
+*.out
+__pycache__/

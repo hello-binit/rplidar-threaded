@@ -1,0 +1,6 @@
+[submodule "src/rplidar_threaded/driver/rplidar_sdk"]
+	path = src/rplidar_threaded/driver/rplidar_sdk
+	url = https://github.com/Slamtec/rplidar_sdk.git
+[submodule "src/rplidar_threaded/driver/readerwriterqueue"]
+	path = src/rplidar_threaded/driver/readerwriterqueue
+	url = https://github.com/cameron314/readerwriterqueue.git

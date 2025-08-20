@@ -1,0 +1,28 @@
+[project]
+name = "rplidar-threaded"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Binit Shah", email = "bshah@hello-robot.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.2.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+# Include non-Python binary assets
+include = [
+  "src/rplidar_threaded/py.typed",
+  "src/rplidar_threaded/driver/*.so",
+]
+
+[tool.hatch.build.targets.wheel]
+# This marks the wheel as NOT pure-Python so it gets a platform tag
+pure-python = false
+
